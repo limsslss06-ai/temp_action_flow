@@ -1,6 +1,21 @@
 # Description：
 # 创建一个，可以在任何地方被访问的 VM。
 # 需要自己在 action setting 定义密码用来登陆。
+
+
+#设置一个 remote 机器。
+#要求：
+#1. 免费
+#2. client 端不需要安装任何应用
+#3. 可以在任何地方被远程访问
+#4. 不限制流量
+
+#方案 overview：
+#1. 使用 github action 提供 VM，
+#2. 可以自行设定密码，以便限制访问。密码使用 token 这样就只有知情者知道密码
+#3. 讲 VM 映射到网站上，使用户这可以直接通过浏览器访问
+
+
 name: Remote GUI VM
 
 on:
