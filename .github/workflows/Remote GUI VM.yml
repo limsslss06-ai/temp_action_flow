@@ -28,7 +28,7 @@ jobs:
     - name: 设置 VNC 密码
       run: |
         mkdir -p ~/.vnc
-        echo "$VNC_PASSWORD" | x11vnc -storepasswd $VNC_PASSWORD ~/.vnc/passwd
+        printf "%s\n" "$VNC_PASSWORD" "$VNC_PASSWORD" | x11vnc -storepasswd - ~/.vnc/passwd
 
     - name: 启动 VNC server
       run: |
