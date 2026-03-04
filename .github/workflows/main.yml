@@ -1,0 +1,26 @@
+name: Show Runner Info
+
+on:
+  workflow_dispatch:
+
+jobs:
+  runner-info:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show system info
+        run: |
+          echo "===== OS ====="
+          uname -a
+          
+          echo "===== CPU ====="
+          lscpu
+          
+          echo "===== Memory ====="
+          free -h
+          
+          echo "===== Disk ====="
+          df -h
+          
+          echo "===== Full system info ====="
+          sudo lshw -short
