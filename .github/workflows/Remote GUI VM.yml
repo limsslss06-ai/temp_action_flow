@@ -1,3 +1,6 @@
+# Description：
+# 创建一个，可以在任何地方被访问的 VM。
+# 需要自己在 action setting 定义密码用来登陆。
 name: Remote GUI VM
 
 on:
